@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Подпись для названия книги -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Название книги:"
+        android:textSize="14sp"
+        android:textColor="@android:color/darker_gray"/>
+
+    <!-- Поле для ввода названия книги -->
+    <EditText
+        android:id="@+id/book_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Введите название книги"
+        android:inputType="text"
+        android:textSize="18sp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Подпись для даты добавления -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Дата добавления:"
+        android:textSize="14sp"
+        android:textColor="@android:color/darker_gray"/>
+
+    <!-- Поле для отображения даты -->
+    <TextView
+        android:id="@+id/book_date"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:layout_marginBottom="16dp"
+        tools:text="01.01.2024"/>
+
+    <!-- ========== ДОБАВЬТЕ ЭТУ КНОПКУ ========== -->
+    <!-- Кнопка для выбора даты начала прочтения -->
+    <Button
+        android:id="@+id/book_start_date_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Выбрать дату начала прочтения"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Чекбокс для отметки "Прочитана" -->
+    <CheckBox
+        android:id="@+id/book_reader"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Прочитана"
+        android:textSize="16sp"/>
+
+</LinearLayout>
