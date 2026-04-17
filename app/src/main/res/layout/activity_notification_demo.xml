@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Notifications in Android"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp" />
+
+    <Button
+        android:id="@+id/simple_notification_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Simple Notification" />
+
+    <Button
+        android:id="@+id/action_notification_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Notification with Actions" />
+
+    <Button
+        android:id="@+id/progress_notification_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Progress Notification" />
+
+    <Button
+        android:id="@+id/big_text_notification_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Big Text Notification" />
+
+    <Button
+        android:id="@+id/big_picture_notification_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Image Notification"
+        android:layout_marginTop="8dp" />
+
+    <Button
+        android:id="@+id/periodic_notification_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Start Periodic (every 15 min)"
+        android:layout_marginTop="8dp" />
+
+    <Button
+        android:id="@+id/stop_periodic_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Stop Periodic"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="@android:color/holo_red_dark" />
+
+    <!-- НАЧАЛО СКРИНШОТА (Задание 3. Кнопка группировки) -->
+    <Button
+        android:id="@+id/group_notification_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Show Grouped Notifications"
+        android:layout_marginTop="8dp" />
+    <!-- КОНЕЦ СКРИНШОТА (Задание 3. Кнопка группировки) -->
+
+    <Button
+        android:id="@+id/cancel_notification_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cancel Notification"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="@android:color/holo_red_dark" />
+
+</LinearLayout>
