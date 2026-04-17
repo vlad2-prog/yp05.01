@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DroidQuest</string>
+
+    <!-- Вопросы -->
+    <string name="question_text">ОС Android основана на ядре Linux</string>
+    <string name="question_2">Android разработан компанией Microsoft</string>
+    <string name="question_3">Первая версия Android вышла в 2008 году</string>
+    <string name="question_4">Android-приложения пишутся на Java/Kotlin</string>
+    <string name="question_5">Android использует файловую систему FAT32</string>
+
+    <!-- НОВЫЕ ВОПРОСЫ (добавить) -->
+    <string name="question_6">Android 10 получил название Queen Cake</string>
+    <string name="question_7">Первое коммерческое устройство Android называлось HTC Dream</string>
+    <string name="question_8">Jetpack Compose используется для создания интерфейсов в Android</string>
+    <string name="question_9">Android был куплен компанией Google в 2005 году</string>
+    <string name="question_10">Google Play Store был запущен в 2012 году</string>
+
+    <!-- Кнопки ответов -->
+    <string name="true_button">Да</string>
+    <string name="false_button">Нет</string>
+
+    <!-- Уведомления (Toast) -->
+    <string name="correct_toast">Верно!</string>
+    <string name="incorrect_toast">Не верно!</string>
+
+    <!-- Описания для ImageButton (доступность) -->
+    <string name="prev_button_description">Предыдущий вопрос</string>
+    <string name="next_button_description">Следующий вопрос</string>
+</resources>
