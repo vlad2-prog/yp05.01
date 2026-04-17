@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_item_new_book"
+        android:icon="@drawable/ic_menu_add"
+        android:title="@string/new_book"
+        app:showAsAction="ifRoom|withText" />
+
+    <item
+        android:id="@+id/menu_item_show_subtitle"
+        android:title="@string/show_subtitle"
+        app:showAsAction="ifRoom" />
+
+    <!-- ========== СКРИНШОТ: НАЧАЛО ========== -->
+    <item
+        android:id="@+id/menu_item_share_list"
+        android:title="@string/share_list"
+        android:icon="@android:drawable/ic_menu_share"
+        app:showAsAction="ifRoom" />
+    <!-- ========== СКРИНШОТ: КОНЕЦ ========== -->
+
+</menu>
