@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">BookDepository</string>
+    <string name="book_title_label">Название книги</string>
+    <string name="book_title_hint">Введите название книги</string>
+    <string name="book_readed_label">Прочтена?</string>
+    <string name="date_picker_title">Дата начала прочтения:</string>
+    <string name="new_book">Новая книга</string>
+    <string name="show_subtitle">Показать подзаголовок</string>
+    <string name="hide_subtitle">Скрыть подзаголовок</string>
+    <string name="subtitle_format">%1$d книг</string>
+
+    <string name="book_report_text">Отправить отчёт о прочтении</string>
+    <string name="book_report">%1$s\nКнига была запланирована к прочтению %2$s и %3$s</string>
+    <string name="book_report_readed">Книга прочитана</string>
+    <string name="book_report_unreaded">Книга не прочитана</string>
+    <string name="book_report_subject">BookDepository: отчёт о прочтении</string>
+    <string name="send_report">Отправить отчёт о прочтении через</string>
+
+    <string name="book_search_text">Открыть книгу в браузере</string>
+
+    <string name="select_cover">Выбрать обложку</string>
+    <string name="no_app_for_image">Нет приложений для отправки изображений</string>
+
+    <string name="share_list">Поделиться списком</string>
+    <string name="share_list_subject">Мои книги</string>
+    <string name="share_list_title">Поделиться списком книг через</string>
+
+    <string name="camera_take_photo">Сделать фото</string>
+    <string name="cover_photo_label">Обложка книги</string>
+    <string name="cover_saved">Обложка сохранена</string>
+    <string name="cover_save_error">Ошибка сохранения обложки</string>
+    <string name="no_camera_app">На устройстве нет приложения камеры</string>
+    <string name="camera_permission_required">Требуется разрешение на использование камеры</string>
+</resources>

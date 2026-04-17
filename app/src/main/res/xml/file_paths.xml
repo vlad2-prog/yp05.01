@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Внутреннее хранилище -->
+    <files-path name="my_images" path="/" />
+
+    <!-- Внешнее хранилище (Pictures) -->
+    <external-files-path name="external_files" path="Pictures" />
+
+    <!-- Стандартная папка Pictures -->
+    <external-path name="external_pictures" path="Pictures" />
+
+    <!-- Кэш для временных файлов -->
+    <cache-path name="cache" path="/" />
+</paths>
