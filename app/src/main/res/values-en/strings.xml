@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DroidQuest</string>
+
+    <!-- Questions -->
+    <string name="question_text">Android OS is based on Linux kernel</string>
+    <string name="question_2">Android is developed by Microsoft</string>
+    <string name="question_3">First version of Android was released in 2008</string>
+    <string name="question_4">Android apps are written in Java/Kotlin</string>
+    <string name="question_5">Android uses FAT32 file system</string>
+
+    <!-- NEW QUESTIONS -->
+    <string name="question_6">Android 10 was named Queen Cake</string>
+    <string name="question_7">The first commercial Android device was called HTC Dream</string>
+    <string name="question_8">Jetpack Compose is used for creating UI in Android</string>
+    <string name="question_9">Android was bought by Google in 2005</string>
+    <string name="question_10">Google Play Store was launched in 2012</string>
+
+    <!-- Answer buttons -->
+    <string name="true_button">Yes</string>
+    <string name="false_button">No</string>
+
+    <!-- Toasts -->
+    <string name="correct_toast">Correct!</string>
+    <string name="incorrect_toast">Incorrect!</string>
+
+    <!-- Content descriptions for ImageButton -->
+    <string name="prev_button_description">Previous question</string>
+    <string name="next_button_description">Next question</string>
+
+    <!-- Strings for DeceitActivity (second activity) -->
+    <string name="warning_text">Are you sure you want to peek at the answer?</string>
+    <string name="show_answer_button">Show answer</string>
+    <string name="deceit_button">Cheat!</string>
+    <string name="judgment_toast">Cheating is not allowed.</string>
+</resources>
